@@ -1,84 +1,269 @@
 {
-  "version": 1,
-  "minAppVersion": 1,
-  "packs": [
+ "format": 2,
+ "minAppVersion": 1,
+ "updated": "2026-12-15",
+ "base": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/",
+ "items": {
+  "stickers": [
+   {
+    "id": "latte",
+    "name": "Latte",
+    "file": "stickers/latte.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "croissant",
+    "name": "Croissant",
+    "file": "stickers/croissant.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "cake-slice",
+    "name": "Strawberry cake",
+    "file": "stickers/cake-slice.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "macarons",
+    "name": "Macarons",
+    "file": "stickers/macarons.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "teapot",
+    "name": "Teapot",
+    "file": "stickers/teapot.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "open-sign",
+    "name": "Open sign",
+    "file": "stickers/open-sign.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "daisy",
+    "name": "Daisy",
+    "file": "stickers/daisy.png",
+    "v": 1,
+    "premium": true,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "tulip",
+    "name": "Tulip",
+    "file": "stickers/tulip.png",
+    "v": 1,
+    "premium": true,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "rose",
+    "name": "Rose",
+    "file": "stickers/rose.png",
+    "v": 1,
+    "premium": true,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "fern",
+    "name": "Fern sprig",
+    "file": "stickers/fern.png",
+    "v": 1,
+    "premium": true,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "lavender",
+    "name": "Lavender",
+    "file": "stickers/lavender.png",
+    "v": 1,
+    "premium": true,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   },
+   {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "file": "stickers/sunflower.png",
+    "v": 1,
+    "premium": true,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 56
+   }
+  ],
+  "washi": [
+   {
+    "id": "coffee-gingham",
+    "name": "Coffee gingham",
+    "file": "washi/coffee-gingham.png",
+    "v": 1,
+    "premium": false,
+    "w": 1200,
+    "h": 160,
+    "added": "2026-12-15"
+   }
+  ],
+  "papers": [
+   {
+    "id": "cafe-linen",
+    "name": "Café linen",
+    "file": "papers/cafe-linen.jpg",
+    "v": 1,
+    "premium": false,
+    "w": 1200,
+    "h": 1698,
+    "added": "2026-12-15"
+   }
+  ],
+  "frames": [
+   {
+    "id": "scallop-cream",
+    "name": "Scallop",
+    "file": "frames/scallop-cream.png",
+    "v": 1,
+    "premium": false,
+    "w": 600,
+    "h": 720,
+    "added": "2026-12-15",
+    "size": 110,
+    "window": [
+     0.12,
+     0.1,
+     0.88,
+     0.76
+    ]
+   }
+  ],
+  "doodles": [
+   {
+    "id": "coffee-beans",
+    "name": "Coffee beans",
+    "file": "doodles/coffee-beans.png",
+    "v": 1,
+    "premium": false,
+    "w": 512,
+    "h": 512,
+    "added": "2026-12-15",
+    "size": 64
+   }
+  ]
+ },
+ "layouts": [
+  {
+   "id": "cafe-date",
+   "name": "Café date",
+   "v": 1,
+   "premium": false,
+   "paper": "papers/cafe-linen",
+   "items": [
     {
-      "id": "cafe-days",
-      "title": "Café days",
-      "premium": false,
-      "packVersion": 1,
-      "cover": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/latte.png",
-      "assets": [
-        {
-          "id": "latte",
-          "name": "Latte",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/latte.png"
-        },
-        {
-          "id": "croissant",
-          "name": "Croissant",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/croissant.png"
-        },
-        {
-          "id": "cake-slice",
-          "name": "Strawberry cake",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/cake-slice.png"
-        },
-        {
-          "id": "macarons",
-          "name": "Macarons",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/macarons.png"
-        },
-        {
-          "id": "teapot",
-          "name": "Teapot",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/teapot.png"
-        },
-        {
-          "id": "open-sign",
-          "name": "Open sign",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/open-sign.png"
-        }
-      ]
+     "kit": "strip_label",
+     "x": 92,
+     "y": 42,
+     "rotation": -2,
+     "title": "Café date"
     },
     {
-      "id": "pressed-florals",
-      "title": "Pressed florals",
-      "premium": true,
-      "packVersion": 1,
-      "cover": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/daisy.png",
-      "assets": [
-        {
-          "id": "daisy",
-          "name": "Daisy",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/daisy.png"
-        },
-        {
-          "id": "tulip",
-          "name": "Tulip",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/tulip.png"
-        },
-        {
-          "id": "rose",
-          "name": "Rose",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/rose.png"
-        },
-        {
-          "id": "fern",
-          "name": "Fern sprig",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/fern.png"
-        },
-        {
-          "id": "lavender",
-          "name": "Lavender",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/lavender.png"
-        },
-        {
-          "id": "sunflower",
-          "name": "Sunflower",
-          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/sunflower.png"
-        }
-      ]
+     "kit": "stamp_date",
+     "x": 282,
+     "y": 60,
+     "rotation": 8
+    },
+    {
+     "asset": "washi/coffee-gingham",
+     "x": 171,
+     "y": 112,
+     "length": 0.55,
+     "rotation": -3
+    },
+    {
+     "asset": "stickers/latte",
+     "x": 96,
+     "y": 196,
+     "scale": 1.5,
+     "rotation": -6
+    },
+    {
+     "asset": "stickers/croissant",
+     "x": 250,
+     "y": 200,
+     "scale": 1.3,
+     "rotation": 8
+    },
+    {
+     "kit": "list_top3",
+     "x": 120,
+     "y": 340,
+     "scale": 1.3,
+     "title": "We ordered",
+     "lines": [
+      "Latte",
+      "Croissant",
+      "Cake to share"
+     ]
+    },
+    {
+     "asset": "doodles/coffee-beans",
+     "x": 276,
+     "y": 330,
+     "scale": 1.1
+    },
+    {
+     "kit": "note_sticky",
+     "x": 254,
+     "y": 428,
+     "rotation": 4,
+     "title": "Best part:"
     }
-  ]
+   ],
+   "added": "2026-12-15"
+  }
+ ]
 }

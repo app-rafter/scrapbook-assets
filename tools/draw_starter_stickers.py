@@ -1,4 +1,8 @@
-"""Draws the starter sticker packs as SVG and renders them to 512px transparent PNGs."""
+"""Draws the starter stickers as SVG and renders them to 512px transparent PNGs.
+
+Run: python3 tools/draw_starter_stickers.py .   (needs cairosvg)
+Writes source/stickers/<id>.svg and stickers/<id>.png. Only used once, for the first stickers.
+"""
 import os, sys, math, cairosvg
 
 INK = "#2E2420"
@@ -120,11 +124,13 @@ PACKS = {"cafe-days": CAFE, "pressed-florals": FLORA}
 
 if __name__ == "__main__":
     out = sys.argv[1]
+    src = os.path.join(out, "source", "stickers")
+    png = os.path.join(out, "stickers")
+    os.makedirs(src, exist_ok=True)
+    os.makedirs(png, exist_ok=True)
     for pack, items in PACKS.items():
-        d = os.path.join(out, "packs", pack, "v1")
-        os.makedirs(d, exist_ok=True)
         for aid, (name, sil, art) in items.items():
             svg = sticker(sil, art)
-            open(os.path.join(d, aid + ".svg"), "w").write(svg)
-            cairosvg.svg2png(bytestring=svg.encode(), write_to=os.path.join(d, aid + ".png"), output_width=512, output_height=512)
+            open(os.path.join(src, aid + ".svg"), "w").write(svg)
+            cairosvg.svg2png(bytestring=svg.encode(), write_to=os.path.join(png, aid + ".png"), output_width=512, output_height=512)
         print(pack, len(items))
