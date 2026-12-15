@@ -1,0 +1,13 @@
+{
+  "title": "Café days",
+  "premium": false,
+  "version": 1,
+  "stickers": {
+    "latte": "Latte",
+    "croissant": "Croissant",
+    "cake-slice": "Strawberry cake",
+    "macarons": "Macarons",
+    "teapot": "Teapot",
+    "open-sign": "Open sign"
+  }
+}

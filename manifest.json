@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "minAppVersion": 1,
+  "packs": [
+    {
+      "id": "cafe-days",
+      "title": "Café days",
+      "premium": false,
+      "packVersion": 1,
+      "cover": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/latte.png",
+      "assets": [
+        {
+          "id": "latte",
+          "name": "Latte",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/latte.png"
+        },
+        {
+          "id": "croissant",
+          "name": "Croissant",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/croissant.png"
+        },
+        {
+          "id": "cake-slice",
+          "name": "Strawberry cake",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/cake-slice.png"
+        },
+        {
+          "id": "macarons",
+          "name": "Macarons",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/macarons.png"
+        },
+        {
+          "id": "teapot",
+          "name": "Teapot",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/teapot.png"
+        },
+        {
+          "id": "open-sign",
+          "name": "Open sign",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/cafe-days/v1/open-sign.png"
+        }
+      ]
+    },
+    {
+      "id": "pressed-florals",
+      "title": "Pressed florals",
+      "premium": true,
+      "packVersion": 1,
+      "cover": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/daisy.png",
+      "assets": [
+        {
+          "id": "daisy",
+          "name": "Daisy",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/daisy.png"
+        },
+        {
+          "id": "tulip",
+          "name": "Tulip",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/tulip.png"
+        },
+        {
+          "id": "rose",
+          "name": "Rose",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/rose.png"
+        },
+        {
+          "id": "fern",
+          "name": "Fern sprig",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/fern.png"
+        },
+        {
+          "id": "lavender",
+          "name": "Lavender",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/lavender.png"
+        },
+        {
+          "id": "sunflower",
+          "name": "Sunflower",
+          "url": "https://cdn.jsdelivr.net/gh/app-rafter/scrapbook-assets@main/packs/pressed-florals/v1/sunflower.png"
+        }
+      ]
+    }
+  ]
+}
