@@ -1,0 +1,14 @@
+[
+  { "id": "latte", "name": "Latte", "added": "2026-12-15" },
+  { "id": "croissant", "name": "Croissant", "added": "2026-12-15" },
+  { "id": "cake-slice", "name": "Strawberry cake", "added": "2026-12-15" },
+  { "id": "macarons", "name": "Macarons", "added": "2026-12-15" },
+  { "id": "teapot", "name": "Teapot", "added": "2026-12-15" },
+  { "id": "open-sign", "name": "Open sign", "added": "2026-12-15" },
+  { "id": "daisy", "name": "Daisy", "premium": true, "added": "2026-12-15" },
+  { "id": "tulip", "name": "Tulip", "premium": true, "added": "2026-12-15" },
+  { "id": "rose", "name": "Rose", "premium": true, "added": "2026-12-15" },
+  { "id": "fern", "name": "Fern sprig", "premium": true, "added": "2026-12-15" },
+  { "id": "lavender", "name": "Lavender", "premium": true, "added": "2026-12-15" },
+  { "id": "sunflower", "name": "Sunflower", "premium": true, "added": "2026-12-15" }
+]
